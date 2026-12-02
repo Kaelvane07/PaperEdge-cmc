@@ -4,6 +4,8 @@
 
 **Prove you have an edge on real CoinMarketCap data before you risk real money.**
 
+![The guided tour: Edge Check's verdict, then the spotlight moves to the second demo trader](docs/images/tour.gif)
+
 PaperEdge is a practice trading app and trading journal built on the CoinMarketCap API. You paper trade crypto, perps,
 options and tokenized stocks on live CMC prices, journal what you do, and then **Edge Check** tells you whether your
 results beat 2,000 random traders on the same coins, or whether you were just lucky.
@@ -18,6 +20,15 @@ Built for **Build with CMC, Round 2** (DoraHacks, November 2026). **Track: Marke
 | DoraHacks | https://dorahacks.io/hackathon/coinmarketcap-api-202611 |
 
 Practice money only. PaperEdge is not a broker and gives no financial advice.
+
+| | |
+|---|---|
+| ![Edge Check: the Chaser's 48 trades against 2,000 random traders](docs/images/edge-check.png) | ![ETH perp ticket with live price, real funding, open interest and 24h liquidations](docs/images/perp-ticket.png) |
+| **Edge Check**: your trades against 2,000 random traders on CMC history | **Live perp**: real funding, open interest and liquidations from CMC |
+| ![Chart Scanner report: falling wedge with two possible outcomes, drawn on real BTC candles](docs/images/chart-scanner.png) | ![CMC data page: every call with credits, speed and errors](docs/images/cmc-data.png) |
+| **Chart Scanner**: pattern, levels and outcomes on real candles | **CMC data**: every call the server made, with credits and responses |
+| ![AI backtester: a 50-day trend strategy tested on 13 years of CMC daily candles against buy and hold](docs/images/ai-backtester.png) | ![A running BTC trend bot with its rules and action log](docs/images/bot.png) |
+| **AI backtester**: plain-words idea, tested on CMC history against holding | **Bots**: the tested rules, trading practice money on live CMC candles |
 
 ## The problem
 
@@ -51,10 +62,7 @@ saved in your browser ("Reset demo" starts over).
 
 On a local server the demo account is one click: no sign-up, no email, no password.
 
-## What is new for the hackathon
-
-PaperEdge was started on 20 November 2026, two days after submissions opened. Everything below was built for this
-hackathon:
+## What was built for this hackathon
 
 | Feature | What it does | CMC data | Code |
 |---|---|---|---|
@@ -68,10 +76,11 @@ hackathon:
 | **Demo mode** | A hands-on guided tour, one-click throwaway accounts that start with open positions, holdings, a bot, watched strategies and example alerts, and two demo traders built from real CMC candles | OHLCV | `server/demo.mjs`, `src/pages/StartHere.tsx`, `src/components/Guide.tsx` |
 | **Holdings** | A second kind of portfolio next to practice trading: enter each real buy with its date and price (PaperEdge fills in that day's CMC close), record sells, and see value, unrealized and realized profit and allocation at live prices | OHLCV history, quotes | `server/holdings.mjs`, `src/components/practice/HoldingsTracker.tsx` |
 | **Chart Scanner** | Pick any market, a candle size and a range. PaperEdge reads the real CMC candles: the trend (a regression), support and resistance (clustered swing highs and lows, with how many times price turned there), fitted trendlines, the pattern (16 shapes such as ascending triangle, bull flag or double top) and two or three possible outcomes with trigger, target and the price that proves them wrong. A short report shows the current shape and outcomes X and Y as simple drawings, then everything is drawn on a real candle chart, with a plain risk warning | OHLCV | `server/lab/chartScan.mjs`, `src/components/lab/ChartScanner.tsx`, `src/components/lab/ScanChart.tsx` |
-| **Bots** | Ask the AI to run a strategy (or a chart scan) as a bot. It backtests it on CMC history and proposes a bot; you press Start. The bot paper-trades a practice portfolio: it opens when the entry rules fire on a closed candle, with the stop and target set, and closes on the exit rules | OHLCV, live quotes | `server/lab/bots.mjs`, `src/components/practice/Bots.tsx` |
+| **AI backtester** | Ask in plain words, like "buy BTC when the 50-day trend turns up". The AI only writes the rules; a fixed engine tests them on years of CMC daily candles (or hourly and 4h ones): a signal on a closed candle fills at the next candle's open, with fees and slippage. Every result is compared with just holding the coin (return, worst drop, return per year), and flagged when it has fewer than 30 trades or stopped working recently. Rules can also use Fear & Greed | OHLCV history, Fear & Greed history | `server/lab/backtest.mjs`, `server/lab/agent.mjs`, `src/components/lab/AskAi.tsx` |
+| **Bots** | Ask the AI to run a strategy (or a chart scan) as a bot. Before proposing it, PaperEdge backtests the exact rules on CMC candle history and shows how they did against holding; you press Start. The bot then paper-trades a practice portfolio on live CMC candles, the same data it was tested on: it opens when the entry rules fire on a closed candle, with the stop and target set, and closes on the exit rules | OHLCV history, live quotes | `server/lab/bots.mjs`, `src/components/practice/Bots.tsx` |
 | **Sample site and no-key mode** | A static copy of the app with real CMC responses recorded by `npm run sample`, for a public link that needs no server. It stays interactive: trades, holdings, bots, watches, chart scans and custom backtests run in the browser on the recorded prices. A local server with no CMC key uses the same recordings, and any request CMC's plan refuses falls back to them, with a banner saying so | all | `scripts/sample.mjs`, `src/lib/sample.ts`, `src/lib/sampleLocal.ts` |
 
-The rest of the app (paper trading engine, journal, analytics, AI backtester, alerts, share links) was built around
+The rest of the app (paper trading engine, journal, analytics, alerts, share links) was built around
 these features: the project layout below shows where each part lives.
 
 ## How the Chart Scanner reads a chart
@@ -335,6 +344,7 @@ scripts/cmc-proof.mjs   captures real API responses
 scripts/sample.mjs      records the sample site data
 public/sample/          recorded CMC responses and AI answers for the sample site
 docs/cmc-api-proof.json real responses from every CMC endpoint the app uses
+docs/images/            README screenshots and the tour GIF
 ```
 
 ## Licence

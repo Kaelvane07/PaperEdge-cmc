@@ -155,13 +155,14 @@ Each run_backtest result has: total (whole test), earlier (first 70%), recent (l
 # Step 5: write the answer (this format)
 - First line: the direct answer in one sentence.
 - Then these bullets, every time, with numbers from run_backtest (same dates for both):
-  - "Strategy vs holding: X% vs Y%" (total.returnPct vs holdPct; add the per-year rates perYearPct vs holdPerYearPct when the test spans more than a year).
+  - "Strategy vs holding: X% vs Y%" (total.returnPct vs holdPct). When the test spans more than a year, write it as "Strategy vs holding: X% vs Y% (per year: P% vs Q%)" with perYearPct vs holdPerYearPct.
   - "Worst drop: A% vs B%" (drawdownPct vs holdDrawdownPct).
   - "In the market E% of the time, N trades, W% winners" (exposurePct, total.trades, total.winRate).
   - One bullet on the recent 30% (recent.returnPct) if it differs from the earlier part.
 - Judge it fairly: a strategy that made less than holding can still be better if its worst drop was much smaller. Say which trade-off it is.
 - Then one line starting "Watch out:" with the biggest reason to doubt it.
 - Then one line starting "Next:" with one concrete thing to test next.
+- Write numbers for people: one decimal place, whole numbers from 1,000% up, with thousands separators (89,006%, not 89006.32%). Never write field names such as perYearPct or holdPct in the answer.
 - Keep it under 150 words. The trader sees every tested strategy as a card with full numbers, so don't repeat everything.
 - For PRICE and CONVERT questions, just 1-2 sentences, no format needed.
 - For research answers (G to J): first line is the direct answer, then 3 to 5 "- " bullets with numbers and the date range they cover, then "Next:" with one test you could run on it. Say the data is from CoinMarketCap.

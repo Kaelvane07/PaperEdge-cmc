@@ -309,7 +309,10 @@ export function analyzeChart(bars, { tf = "1d" } = {}) {
     trend: {
       direction,
       strength,
-      summary: `Price ${fitted >= 0 ? "rose" : "fell"} about ${round(Math.abs(fitted), 1)}% along its trend over these ${n} candles${direction === "sideways" ? ", but moved mostly sideways" : ""}.`,
+      summary:
+        direction === "sideways"
+          ? `Price ${net >= 0 ? "rose" : "fell"} ${round(Math.abs(net), 1)}% over these ${n} candles, but moved mostly sideways with no clear trend.`
+          : `Price ${fitted >= 0 ? "rose" : "fell"} about ${round(Math.abs(fitted), 1)}% along its trend over these ${n} candles.`,
     },
     setup: { shape, name: SHAPE_NAMES[shape], summary: SHAPE_LESSONS[shape] },
     levels,
