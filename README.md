@@ -1,5 +1,7 @@
 # PaperEdge
 
+[![Check](https://github.com/Kaelvane07/PaperEdge-cmc/actions/workflows/check.yml/badge.svg)](https://github.com/Kaelvane07/PaperEdge-cmc/actions/workflows/check.yml)
+
 **Prove you have an edge on real CoinMarketCap data before you risk real money.**
 
 PaperEdge is a practice trading app and trading journal built on the CoinMarketCap API. You paper trade crypto, perps,
