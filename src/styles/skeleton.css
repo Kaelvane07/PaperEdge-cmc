@@ -1,0 +1,72 @@
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+.bone {
+  display: block;
+  flex-shrink: 0;
+  max-width: 100%;
+  border-radius: 7px;
+  background: linear-gradient(90deg, #151517 25%, #222226 50%, #151517 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s linear infinite;
+}
+.bone.round {
+  border-radius: 50%;
+}
+.logo-bone {
+  position: absolute;
+  inset: 0;
+}
+.skeleton {
+  min-width: 0;
+}
+.bone-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 63px;
+  padding: 0 16px;
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+}
+.bone-row:last-child {
+  border-bottom: 0;
+}
+.bone-row > .bone:not(.round) {
+  flex-shrink: 1;
+}
+.bone-lines {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: 8px;
+}
+.bone-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  padding: 18px 14px 24px;
+  overflow: hidden;
+}
+.bone-chart .bone {
+  flex: 1;
+  min-width: 0;
+}
+.trade-loading {
+  gap: 16px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

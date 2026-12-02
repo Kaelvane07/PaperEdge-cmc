@@ -1,0 +1,330 @@
+.edge-start {
+  gap: 14px;
+}
+.edge-how {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+}
+.edge-progress {
+  height: 4px;
+  border-radius: 4px;
+  background: var(--line);
+  overflow: hidden;
+}
+.edge-progress i {
+  display: block;
+  width: 35%;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--accent);
+  animation: edge-progress 1.4s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+@keyframes edge-progress {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(290%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .edge-progress i {
+    width: 100%;
+    animation: none;
+    opacity: 0.5;
+  }
+}
+.edge-verdict {
+  display: grid;
+  gap: 10px;
+  border-color: var(--control);
+}
+.edge-verdict.good {
+  border-color: rgba(93, 212, 168, 0.45);
+}
+.edge-verdict.bad {
+  border-color: rgba(255, 107, 107, 0.45);
+}
+.edge-verdict.warn {
+  border-color: rgba(245, 200, 66, 0.45);
+}
+.edge-label {
+  font-size: 22px;
+  letter-spacing: -0.02em;
+}
+.edge-headline {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text);
+}
+.edge-spread {
+  display: grid;
+  grid-template-columns: repeat(24, minmax(0, 1fr));
+  align-items: end;
+  gap: 3px;
+  height: 160px;
+  padding-bottom: 26px;
+  position: relative;
+}
+.edge-bin {
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+}
+.edge-bin i {
+  display: block;
+  width: 100%;
+  border-radius: 3px 3px 0 0;
+  background: var(--hover);
+}
+.edge-bin.you i {
+  background: var(--accent);
+  min-height: 100%;
+}
+.edge-axis {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.edge-axis span:nth-child(2) {
+  text-align: center;
+}
+.chip.live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--pos);
+  border-color: rgba(93, 212, 168, 0.4);
+}
+.liq-bar {
+  display: flex;
+  height: 6px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--line);
+}
+.liq-bar i.neg {
+  background: var(--neg);
+}
+.liq-bar i.pos {
+  background: var(--pos);
+}
+.warn-text {
+  color: var(--warn);
+}
+.cmc-calls {
+  gap: 0;
+}
+.cmc-call {
+  display: grid;
+  gap: 8px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.cmc-call:last-child {
+  border-bottom: 0;
+}
+.cmc-path {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+  color: var(--text);
+}
+.cmc-sample {
+  margin: 10px 0 0;
+  padding: 12px;
+  max-height: 320px;
+  overflow: auto;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  line-height: 1.5;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  color: var(--muted);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .cmc-ends td:first-child {
+    white-space: normal;
+    word-break: break-all;
+    width: 60%;
+    font-size: 11px;
+  }
+  .edge-spread {
+    gap: 1px;
+  }
+  .edge-axis span:nth-child(2) {
+    display: none;
+  }
+}
+
+.start {
+  gap: 22px;
+  max-width: 760px;
+}
+.start-head .page-title {
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.start-choices {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.start-num {
+  color: var(--dim);
+  font-weight: 500;
+  margin-right: 2px;
+}
+.start-choice.done .start-icon {
+  color: var(--text);
+  border-color: var(--muted);
+}
+.start-choice.done .start-text b {
+  color: var(--muted);
+}
+.demo-terms {
+  margin: 0;
+  line-height: 1.5;
+}
+.demo-terms a {
+  text-decoration: underline;
+}
+.start-choice {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  text-align: left;
+  padding: 18px 20px;
+  background: var(--panel);
+  border: 1px solid var(--line2);
+  border-radius: var(--radius);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    border-color 0.15s,
+    transform 0.1s;
+}
+.start-choice:hover {
+  background: var(--hover);
+  border-color: var(--muted);
+}
+.start-choice:active {
+  transform: scale(0.99);
+}
+.start-choice:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.start-choice:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+.start-choice.primary {
+  border-color: var(--accent);
+}
+.start-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  background: var(--panel2);
+  border: 1px solid var(--line2);
+}
+.start-choice.primary .start-icon {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+.start-text {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.start-text b {
+  font-size: 16px;
+  font-weight: 600;
+}
+.start-text span {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.start-arrow {
+  color: var(--muted);
+  transition: transform 0.15s;
+}
+.start-choice:hover .start-arrow {
+  color: var(--text);
+  transform: translateX(3px);
+}
+@media (max-width: 480px) {
+  .start-head .page-title {
+    font-size: 23px;
+  }
+  .start-choice {
+    gap: 12px;
+    padding: 16px 14px;
+  }
+  .start-icon {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+.edge-traders {
+  display: grid;
+  gap: 14px;
+}
+.edge-trader-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+.edge-trader {
+  display: grid;
+  gap: 4px;
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line2);
+  background: var(--panel2);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    border-color 0.15s;
+}
+.edge-trader:hover {
+  background: var(--hover);
+  border-color: var(--muted);
+}
+.edge-trader.on {
+  border-color: var(--accent);
+}
+.edge-trader:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+.edge-trader:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

@@ -1,0 +1,47 @@
+{
+  "name": "paperedge",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "start": "node server/start.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "proof": "node scripts/cmc-proof.mjs",
+    "sample": "node scripts/sample.mjs",
+    "build:sample": "tsc -b && vite build --mode sample --outDir dist-sample && node scripts/sample-headers.mjs",
+    "preview:sample": "vite preview --mode sample --outDir dist-sample --port 5190",
+    "typecheck": "tsc --noEmit -p .",
+    "check": "npm run format:check && npm run typecheck && npm test && npm run build",
+    "format": "prettier --write src server tests scripts vite.config.ts",
+    "format:check": "prettier --check src server tests scripts vite.config.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.10.0",
+    "@fontsource-variable/geist": "5.3.0",
+    "@fontsource-variable/geist-mono": "5.3.0",
+    "framer-motion": "^14.14.0",
+    "lucide-react": "^1.75.0",
+    "papaparse": "^5.7.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.5",
+    "recharts": "^3.11.0",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/papaparse": "^5.5.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "prettier": "3.9.10",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

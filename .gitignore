@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-sample
+.wrangler
+.DS_Store
+.env
+.env.*
+!.env.example
+data/
+backups/
+*.tsbuildinfo
+FINISHING.md
+PRODUCT.md
+DONTPUBLISH

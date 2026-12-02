@@ -1,0 +1,1330 @@
+{
+  "capturedAt": "2026-11-29T16:18:43.414Z",
+  "rest": [
+    {
+      "label": "Top coins with live quotes",
+      "request": "GET https://pro-api.coinmarketcap.com/v1/cryptocurrency/listings/latest?limit=5",
+      "http": 200,
+      "ms": 470,
+      "credits": 1,
+      "error": null,
+      "data": [
+        {
+          "id": 1,
+          "name": "Bitcoin",
+          "symbol": "BTC",
+          "slug": "bitcoin",
+          "infinite_supply": false,
+          "circulating_supply": 20117925,
+          "total_supply": 20117925,
+          "max_supply": 21000000,
+          "date_added": "2010-07-13T00:00:00.000Z",
+          "num_market_pairs": 12794,
+          "cmc_rank": 1,
+          "last_updated": "2026-11-29T16:18:18.023Z",
+          "tvl_ratio": null,
+          "platform": null,
+          "self_reported_circulating_supply": null,
+          "self_reported_market_cap": null,
+          "minted_market_cap": 1204354752378.71,
+          "quote": {
+            "USD": {
+              "price": 59864.76002762281,
+              "volume_24h": 17604003941.468575,
+              "cex_volume_24h": 17583978101.487545,
+              "dex_volume_24h": 20025839.981029402,
+              "volume_change_24h": 11.268569458966,
+              "percent_change_1h": 0.043020321358,
+              "percent_change_24h": 0.810130362841,
+              "percent_change_7d": -1.756116817591,
+              "percent_change_30d": -22.803538300248,
+              "percent_change_60d": -28.977159489815,
+              "percent_change_90d": -23.789278450143,
+              "market_cap": 1204354752378.7136,
+              "market_cap_dominance": 58.6245,
+              "fully_diluted_market_cap": 1257159960580.08,
+              "tvl": null,
+              "last_updated": "2026-11-29T16:18:18.023Z"
+            }
+          },
+          "tags": [
+            "mineable",
+            "pow",
+            "sha-256"
+          ]
+        },
+        {
+          "id": 1027,
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "infinite_supply": true,
+          "circulating_supply": 122262572.01725654,
+          "total_supply": 122262572.01725654,
+          "max_supply": null,
+          "date_added": "2015-08-07T00:00:00.000Z",
+          "num_market_pairs": 14490,
+          "cmc_rank": 2,
+          "last_updated": "2026-11-29T16:18:18.174Z",
+          "tvl_ratio": null,
+          "platform": null,
+          "self_reported_circulating_supply": null,
+          "self_reported_market_cap": null,
+          "minted_market_cap": 202499673569.16,
+          "quote": {
+            "USD": {
+              "price": 1656.2687192657324,
+              "volume_24h": 7270456271.549752,
+              "cex_volume_24h": 7163941108.07503,
+              "dex_volume_24h": 106515163.47471988,
+              "volume_change_24h": -2.037318202486,
+              "percent_change_1h": -0.024795632007,
+              "percent_change_24h": 0.60536873089,
+              "percent_change_7d": -3.402208841925,
+              "percent_change_30d": -25.865886831346,
+              "percent_change_60d": -38.35359023388,
+              "percent_change_90d": -32.737799844535,
+              "market_cap": 202499673569.15585,
+              "market_cap_dominance": 9.862,
+              "fully_diluted_market_cap": 202499673569.16,
+              "tvl": null,
+              "last_updated": "2026-11-29T16:18:18.174Z"
+            }
+          },
+          "tags": [
+            "pos",
+            "smart-contracts",
+            "ethereum-ecosystem"
+          ]
+        },
+        {
+          "id": 825,
+          "name": "Tether USDt",
+          "symbol": "USDT",
+          "slug": "tether",
+          "infinite_supply": true,
+          "circulating_supply": 173697681397.54208,
+          "total_supply": 180256217037.35895,
+          "max_supply": null,
+          "date_added": "2015-02-25T00:00:00.000Z",
+          "num_market_pairs": 209065,
+          "cmc_rank": 3,
+          "last_updated": "2026-11-29T16:18:18.102Z",
+          "tvl_ratio": null,
+          "platform": {
+            "id": 1027,
+            "slug": "ethereum",
+            "name": "Ethereum",
+            "symbol": "ETH",
+            "token_address": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+          },
+          "self_reported_circulating_supply": null,
+          "self_reported_market_cap": null,
+          "minted_market_cap": 180084438324.71,
+          "quote": {
+            "USD": {
+              "price": 0.9990470303023338,
+              "volume_24h": 35732364304.15215,
+              "cex_volume_24h": 34953271884.17059,
+              "dex_volume_24h": 779092419.9814212,
+              "volume_change_24h": -3.975885572687,
+              "percent_change_1h": -0.013149784734,
+              "percent_change_24h": -0.014501725826,
+              "percent_change_7d": 0.056800398577,
+              "percent_change_30d": 0.03659289276,
+              "percent_change_60d": -0.035862071702,
+              "percent_change_90d": -0.075954568986,
+              "market_cap": 173532152770.61536,
+              "market_cap_dominance": 8.4486,
+              "fully_diluted_market_cap": 180084438324.71,
+              "tvl": null,
+              "last_updated": "2026-11-29T16:18:18.102Z"
+            }
+          },
+          "tags": [
+            "stablecoin",
+            "asset-backed-stablecoin",
+            "usd-stablecoin"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Tokenized stock tokens by CMC id",
+      "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/quotes/latest?id=36992,5176",
+      "http": 200,
+      "ms": 311,
+      "credits": 1,
+      "error": null,
+      "data": {
+        "5176": {
+          "tags": [
+            {
+              "slug": "ethereum-ecosystem",
+              "name": "Ethereum Ecosystem",
+              "category": "PLATFORM"
+            },
+            {
+              "slug": "bnb-chain-ecosystem",
+              "name": "BNB Chain Ecosystem",
+              "category": "PLATFORM"
+            },
+            {
+              "slug": "tokenized-gold",
+              "name": "Tokenized Gold",
+              "category": "CATEGORY"
+            }
+          ],
+          "id": 5176,
+          "name": "Tether Gold",
+          "symbol": "XAUt",
+          "slug": "tether-gold",
+          "is_active": 1,
+          "infinite_supply": false,
+          "is_fiat": 0,
+          "circulating_supply": 749423.564532,
+          "total_supply": 827417.63,
+          "max_supply": null,
+          "date_added": "2020-02-07T00:00:00.000Z",
+          "num_market_pairs": 510,
+          "cmc_rank": 28,
+          "last_updated": "2026-11-29T16:18:18.067Z",
+          "tvl_ratio": 0.90281339,
+          "platform": {
+            "id": 1027,
+            "slug": "ethereum",
+            "name": "Ethereum",
+            "symbol": "ETH",
+            "token_address": "0x68749665FF8D2d112Fa859AA293F07A622782F38"
+          },
+          "self_reported_circulating_supply": 48450,
+          "self_reported_market_cap": 177008803.6352837,
+          "minted_market_cap": 3022914443.61,
+          "quote": {
+            "USD": {
+              "price": 3653.432479572419,
+              "volume_24h": 73253836.80479942,
+              "volume_change_24h": -42.079988674045,
+              "cex_volume_24h": 70308646.7342065,
+              "dex_volume_24h": 2945190.070592933,
+              "percent_change_1h": 0.021392404359,
+              "percent_change_24h": 0.292917785747,
+              "percent_change_7d": 2.891472510866,
+              "percent_change_30d": -6.220897672327,
+              "percent_change_60d": -12.231042373286,
+              "percent_change_90d": -17.462869487393,
+              "market_cap": 2737968391.6181455,
+              "market_cap_dominance": 0.1333,
+              "fully_diluted_market_cap": 3022914443.61,
+              "tvl": 3032831489,
+              "last_updated": "2026-11-29T16:17:04.000Z"
+            }
+          }
+        },
+        "36992": {
+          "tags": [
+            {
+              "slug": "defi",
+              "name": "DeFi",
+              "category": "CATEGORY"
+            },
+            {
+              "slug": "ethereum-ecosystem",
+              "name": "Ethereum Ecosystem",
+              "category": "PLATFORM"
+            },
+            {
+              "slug": "tokenized-stock",
+              "name": "Tokenized Stock",
+              "category": "CATEGORY"
+            }
+          ],
+          "id": 36992,
+          "name": "NVIDIA tokenized stock (xStock)",
+          "symbol": "NVDAX",
+          "slug": "nvidia-tokenized-stock-xstock",
+          "is_active": 1,
+          "infinite_supply": true,
+          "is_fiat": 0,
+          "circulating_supply": 897022.4168518,
+          "total_supply": 1849141.72690931,
+          "max_supply": null,
+          "date_added": "2025-07-01T07:20:20.000Z",
+          "num_market_pairs": 121,
+          "cmc_rank": 239,
+          "last_updated": "2026-11-29T16:18:18.037Z",
+          "tvl_ratio": null,
+          "platform": {
+            "id": 5426,
+            "slug": "solana",
+            "name": "Solana",
+            "symbol": "SOL",
+            "token_address": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh"
+          },
+          "self_reported_circulating_supply": null,
+          "self_reported_market_cap": null,
+          "minted_market_cap": 280302430.55,
+          "quote": {
+            "USD": {
+              "price": 151.58515243837908,
+              "volume_24h": 10462005.073539123,
+              "volume_change_24h": -52.574976517359,
+              "cex_volume_24h": 6394858.979132525,
+              "dex_volume_24h": 4067146.0944065982,
+              "percent_change_1h": -0.042188005155,
+              "percent_change_24h": 2.619053752243,
+              "percent_change_7d": 14.084622475357,
+              "percent_change_30d": -26.128705471131,
+              "percent_change_60d": -34.362703609846,
+              "percent_change_90d": -31.031792731226,
+              "market_cap": 135975279.79912332,
+              "market_cap_dominance": 0,
+              "fully_diluted_market_cap": 280302430.55,
+              "tvl": null,
+              "last_updated": "2026-11-29T16:17:04.000Z"
+            }
+          }
+        }
+      }
+    },
+    {
+      "label": "Recent candles (v5, last 30 days on Startup)",
+      "request": "GET https://pro-api.coinmarketcap.com/v5/cryptocurrency/ohlcv/historical?id=1&interval=4h&count=3",
+      "http": 200,
+      "ms": 284,
+      "credits": 1,
+      "error": null,
+      "data": [
+        [
+          59238.95902918913,
+          59582.14230876828,
+          59211.34117169923
+        ],
+        [
+          59322.16782699753,
+          59330.221325492734,
+          58270.120614738255
+        ],
+        [
+          59031.732384660216,
+          60111.68565788328,
+          58665.57957400078
+        ]
+      ]
+    },
+    {
+      "label": "Long history (v2, a year of daily candles)",
+      "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/ohlcv/historical?id=1&time_period=daily&interval=daily&count=3",
+      "http": 200,
+      "ms": 312,
+      "credits": 1,
+      "error": null,
+      "data": {
+        "id": 1,
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "quotes": [
+          {
+            "quote": {
+              "USD": {
+                "open": 60378.19833738993,
+                "high": 61532.556079308655,
+                "low": 59879.44624342388,
+                "close": 60494.70989939743,
+                "volume": 21740250213.13,
+                "market_cap": 1216937616106.48,
+                "timestamp": "2026-11-26T23:59:59.999Z"
+              }
+            },
+            "time_open": "2026-11-26T00:00:00.000Z",
+            "time_high": "2026-11-26T00:17:00.000Z",
+            "time_low": "2026-11-26T15:09:00.000Z",
+            "time_close": "2026-11-26T23:59:59.999Z"
+          },
+          {
+            "quote": {
+              "USD": {
+                "open": 60494.70989939743,
+                "high": 62104.90080829026,
+                "low": 58759.46998414677,
+                "close": 59866.37047640165,
+                "volume": 32034442368.78,
+                "market_cap": 1204282478720.42,
+                "timestamp": "2026-11-27T23:59:59.999Z"
+              }
+            },
+            "time_open": "2026-11-27T00:00:00.000Z",
+            "time_high": "2026-11-27T08:19:00.000Z",
+            "time_low": "2026-11-27T15:05:00.000Z",
+            "time_close": "2026-11-27T23:59:59.999Z"
+          },
+          {
+            "quote": {
+              "USD": {
+                "open": 59866.37047640165,
+                "high": 60198.087962192476,
+                "low": 58896.078649178075,
+                "close": 59321.42348360537,
+                "volume": 13208591028.05,
+                "market_cap": 1193293112532.26,
+                "timestamp": "2026-11-28T23:59:59.999Z"
+              }
+            },
+            "time_open": "2026-11-28T00:00:00.000Z",
+            "time_high": "2026-11-28T02:17:00.000Z",
+            "time_low": "2026-11-28T13:49:00.000Z",
+            "time_close": "2026-11-28T23:59:59.999Z"
+          }
+        ]
+      }
+    },
+    {
+      "label": "Short-interval quote history",
+      "request": "GET https://pro-api.coinmarketcap.com/v3/cryptocurrency/quotes/historical?id=1&interval=15m&count=3",
+      "http": 200,
+      "ms": 755,
+      "credits": 1,
+      "error": null,
+      "data": {
+        "1": {
+          "id": 1,
+          "name": "Bitcoin",
+          "symbol": "BTC",
+          "is_active": 1,
+          "is_fiat": 0,
+          "quotes": [
+            {
+              "timestamp": "2026-11-29T15:30:00.000Z",
+              "quote": {
+                "USD": {
+                  "price": 59895.3392460565,
+                  "percent_change_1h": 0.465845196052,
+                  "percent_change_24h": 1.081368975423,
+                  "percent_change_7d": -1.588331755974,
+                  "percent_change_30d": -22.692476576842,
+                  "volume_24h": 17537767986.57,
+                  "market_cap": 1204969942801.7212,
+                  "circulating_supply": 20117925,
+                  "total_supply": 20117925,
+                  "timestamp": "2026-11-29T15:30:00.000Z"
+                }
+              }
+            },
+            {
+              "timestamp": "2026-11-29T15:45:00.000Z",
+              "quote": {
+                "USD": {
+                  "price": 59961.217364058764,
+                  "percent_change_1h": 0.028235157352,
+                  "percent_change_24h": 1.18258202151,
+                  "percent_change_7d": -1.18385374464,
+                  "percent_change_30d": -22.504310086319,
+                  "volume_24h": 17620899148.75,
+                  "market_cap": 1206295273838.832,
+                  "circulating_supply": 20117925,
+                  "total_supply": 20117925,
+                  "timestamp": "2026-11-29T15:45:00.000Z"
+                }
+              }
+            },
+            {
+              "timestamp": "2026-11-29T16:00:00.000Z",
+              "quote": {
+                "USD": {
+                  "price": 59928.70454897964,
+                  "percent_change_1h": 0.086921855802,
+                  "percent_change_24h": 0.797083787488,
+                  "percent_change_7d": -1.445958434689,
+                  "percent_change_30d": -22.662445147998,
+                  "volume_24h": 17593659763.21,
+                  "market_cap": 1205641183463.5312,
+                  "circulating_supply": 20117925,
+                  "total_supply": 20117925,
+                  "timestamp": "2026-11-29T16:00:00.000Z"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "label": "Perp funding and open interest",
+      "request": "GET https://pro-api.coinmarketcap.com/v5/cryptocurrency/derivatives/market-pairs/list/latest?crypto_id=1&category=perpetual&center_type=cex&sort=cmc_rank_advanced&limit=3",
+      "http": 200,
+      "ms": 320,
+      "credits": 1,
+      "error": null,
+      "data": {
+        "crypto_id": 1,
+        "crypto_name": "Bitcoin",
+        "symbol": "BTC",
+        "num_market_pairs": 150,
+        "market_pairs": [
+          {
+            "market_id": 47150,
+            "market_pair_symbol": "BTC/USDT",
+            "category": "perpetual",
+            "fee_type": "percentage",
+            "outlier_detected": false,
+            "exclusions": [],
+            "exchange": {
+              "exchange_id": 270,
+              "exchange_name": "Binance",
+              "exchange_slug": "binance"
+            },
+            "market_pair_base": {
+              "crypto_id": 1,
+              "symbol": "BTC",
+              "exchange_symbol": "BTC",
+              "currency_type": "cryptocurrency"
+            },
+            "market_pair_quote": {
+              "crypto_id": 825,
+              "symbol": "USDT",
+              "exchange_symbol": "USDT",
+              "currency_type": "cryptocurrency"
+            },
+            "exchange_reported_quotes": [
+              {
+                "convert_id": 2781,
+                "convert_symbol": "USD",
+                "price": 59862.2,
+                "volume_24h_base": 122348.99344361,
+                "volume_24h_quote": 7324079915.32,
+                "open_interest": 5943768241.9724,
+                "index_price": 59800.94130041,
+                "index_basis": -0.00002338489008,
+                "funding_rate": 0.00006892,
+                "last_updated": "2026-11-29T16:15:17.000Z"
+              }
+            ],
+            "quotes": [
+              {
+                "convert_id": 2781,
+                "convert_symbol": "USD",
+                "price": 59802.33973885,
+                "volume_24h": 7316815267.113351,
+                "open_interest": 5943768241.9724,
+                "last_updated": "2026-11-29T16:15:17.000Z"
+              }
+            ]
+          },
+          {
+            "market_id": 1294495,
+            "market_pair_symbol": "BTC/USDC",
+            "category": "perpetual",
+            "fee_type": "percentage",
+            "outlier_detected": false,
+            "exclusions": [],
+            "exchange": {
+              "exchange_id": 270,
+              "exchange_name": "Binance",
+              "exchange_slug": "binance"
+            },
+            "market_pair_base": {
+              "crypto_id": 1,
+              "symbol": "BTC",
+              "exchange_symbol": "BTC",
+              "currency_type": "cryptocurrency"
+            },
+            "market_pair_quote": {
+              "crypto_id": 3408,
+              "symbol": "USDC",
+              "exchange_symbol": "USDC",
+              "currency_type": "cryptocurrency"
+            },
+            "exchange_reported_quotes": [
+              {
+                "convert_id": 2781,
+                "convert_symbol": "USD",
+                "price": 59809.8,
+                "volume_24h_base": 24723.11149678,
+                "volume_24h_quote": 1478684354,
+                "open_interest": 1573997640.2364,
+                "index_price": 59802.37870375,
+                "index_basis": -0.0000475213698,
+                "funding_rate": 0.00006959,
+                "last_updated": "2026-11-29T16:15:17.000Z"
+              }
+            ],
+            "quotes": [
+              {
+                "convert_id": 2781,
+                "convert_symbol": "USD",
+                "price": 59805.2205947,
+                "volume_24h": 1478511874.5872378,
+                "open_interest": 1573997640.2364,
+                "last_updated": "2026-11-29T16:15:17.000Z"
+              }
+            ]
+          },
+          {
+            "market_id": 48215,
+            "market_pair_symbol": "BTC/USDT",
+            "category": "perpetual",
+            "fee_type": "percentage",
+            "outlier_detected": false,
+            "exclusions": [],
+            "exchange": {
+              "exchange_id": 294,
+              "exchange_name": "OKX",
+              "exchange_slug": "okx"
+            },
+            "market_pair_base": {
+              "crypto_id": 1,
+              "symbol": "BTC",
+              "exchange_symbol": "BTC",
+              "currency_type": "cryptocurrency"
+            },
+            "market_pair_quote": {
+              "crypto_id": 825,
+              "symbol": "USDT",
+              "exchange_symbol": "USDT",
+              "currency_type": "cryptocurrency"
+            },
+            "exchange_reported_quotes": [
+              {
+                "convert_id": 2781,
+                "convert_symbol": "USD",
+                "price": 60000,
+                "volume_24h_base": 72678.2059,
+                "volume_24h_quote": 4360692354,
+                "open_interest": 1944354472.106873,
+                "index_price": 59856.98108324,
+                "index_basis": -0.00142125760841,
+                "funding_rate": 0.0000488076376758,
+                "last_updated": "2026-11-29T16:15:30.635Z"
+              }
+            ],
+            "quotes": [
+              {
+                "convert_id": 2781,
+                "convert_symbol": "USD",
+                "price": 59942.05327302,
+                "volume_24h": 4356479078.095514,
+                "open_interest": 1944354472.106873,
+                "last_updated": "2026-11-29T16:15:30.635Z"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Liquidations per coin",
+      "request": "GET https://pro-api.coinmarketcap.com/v5/derivatives/liquidations/cryptocurrency/list/latest?limit=3",
+      "http": 200,
+      "ms": 577,
+      "credits": 1,
+      "error": null,
+      "data": {
+        "cryptocurrencies": [
+          {
+            "name": "Bitcoin",
+            "symbol": "BTC",
+            "slug": "bitcoin",
+            "quotes": [
+              {
+                "symbol": "USD",
+                "crypto_id": 2781,
+                "total_liquidations_1h": 878466.98414,
+                "long_liquidations_1h": 592811.9879,
+                "short_liquidations_1h": 285654.99624,
+                "total_liquidations_4h": 36265084.36611,
+                "long_liquidations_4h": 3473922.975885,
+                "short_liquidations_4h": 32791161.390225,
+                "total_liquidations_24h": 89175392.302004,
+                "long_liquidations_24h": 46828815.343874,
+                "short_liquidations_24h": 42346576.95813,
+                "last_updated": "2026-11-29T16:18:00.000Z"
+              }
+            ],
+            "crypto_id": 1,
+            "cmc_rank": 1
+          },
+          {
+            "name": "Ethereum",
+            "symbol": "ETH",
+            "slug": "ethereum",
+            "quotes": [
+              {
+                "symbol": "USD",
+                "crypto_id": 2781,
+                "total_liquidations_1h": 81658.93679,
+                "long_liquidations_1h": 37168.64756,
+                "short_liquidations_1h": 44490.28923,
+                "total_liquidations_4h": 14610104.400375,
+                "long_liquidations_4h": 3237717.99661,
+                "short_liquidations_4h": 11372386.403765,
+                "total_liquidations_24h": 61628462.999965,
+                "long_liquidations_24h": 40476058.06521,
+                "short_liquidations_24h": 21152404.934755,
+                "last_updated": "2026-11-29T16:18:00.000Z"
+              }
+            ],
+            "crypto_id": 1027,
+            "cmc_rank": 2
+          },
+          {
+            "name": "Solana",
+            "symbol": "SOL",
+            "slug": "solana",
+            "quotes": [
+              {
+                "symbol": "USD",
+                "crypto_id": 2781,
+                "total_liquidations_1h": 243071.20106,
+                "long_liquidations_1h": 0,
+                "short_liquidations_1h": 243071.20106,
+                "total_liquidations_4h": 2441173.998804,
+                "long_liquidations_4h": 148703.1363,
+                "short_liquidations_4h": 2292470.862504,
+                "total_liquidations_24h": 7909777.288793,
+                "long_liquidations_24h": 4508331.626438,
+                "short_liquidations_24h": 3401445.662355,
+                "last_updated": "2026-11-29T16:18:00.000Z"
+              }
+            ],
+            "crypto_id": 5426,
+            "cmc_rank": 7
+          }
+        ],
+        "total_size": 1023,
+        "has_more": true
+      }
+    },
+    {
+      "label": "Market-wide liquidations",
+      "request": "GET https://pro-api.coinmarketcap.com/v5/derivatives/liquidations/quotes/latest",
+      "http": 200,
+      "ms": 308,
+      "credits": 1,
+      "error": null,
+      "data": {
+        "quotes": [
+          {
+            "symbol": "USD",
+            "crypto_id": 2781,
+            "total_liquidations_1h": 3834155.127683708,
+            "long_liquidations_1h": 1389933.6981750252,
+            "short_liquidations_1h": 2444221.429508683,
+            "total_liquidations_4h": 72446068.7395232,
+            "long_liquidations_4h": 9764508.40246898,
+            "short_liquidations_4h": 62681560.33705422,
+            "total_liquidations_24h": 227764759.89536723,
+            "long_liquidations_24h": 131011269.38539538,
+            "short_liquidations_24h": 96753490.50997187,
+            "last_updated": "2026-11-29T16:16:00.000Z"
+          }
+        ]
+      }
+    },
+    {
+      "label": "RWA underlying and issuers",
+      "request": "GET https://pro-api.coinmarketcap.com/v5/real-world-assets/quotes/latest?symbol=NVDA&skip_invalid=true",
+      "http": 200,
+      "ms": 280,
+      "credits": 1,
+      "error": null,
+      "data": {
+        "rwa_assets": [
+          {
+            "name": "Nvidia Corp",
+            "symbol": "NVDA",
+            "slug": "nvidia",
+            "quotes": [
+              {
+                "symbol": "USD",
+                "crypto_id": 2781,
+                "average_tokenized_price": 151.54784006819702,
+                "tokenized_market_cap": 430442242.6714249,
+                "tokenized_volume_24h": 85305252.78609231,
+                "last_updated": "2026-11-29T16:17:04.000Z"
+              }
+            ],
+            "rwa_id": 2,
+            "asset_type": "stock",
+            "rwa_rank": 4,
+            "has_tokens": true,
+            "average_tokenized_price": 151.54784006819702,
+            "tokenized_market_cap": 430442242.6714249,
+            "tokenized_volume_24h": 85305252.78609231,
+            "last_updated": "2026-11-29T16:18:11.360Z",
+            "tokens": [
+              {
+                "symbol": "NVDAX",
+                "name": "NVIDIA tokenized stock (xStock)",
+                "price": 151.58515243837908,
+                "crypto_id": 36992,
+                "issuer_id": "6878977dcbbf471de3366e85",
+                "issuer_name": "Backed Assets",
+                "market_cap": 135975279.79912403,
+                "volume_24h": 10462005.073539123
+              },
+              {
+                "symbol": "NVDA.D",
+                "name": "NVIDIA tokenized stock (Dinari)",
+                "price": null,
+                "crypto_id": 28616,
+                "issuer_id": "688c6172abae9b5b9fb30359",
+                "issuer_name": "Dinari Assets",
+                "market_cap": null,
+                "volume_24h": null
+              },
+              {
+                "symbol": "NVDAon",
+                "name": "NVIDIA Tokenized Stock (Ondo)",
+                "price": 151.65919437346594,
+                "crypto_id": 38093,
+                "issuer_id": "688ca4ccabae9b5b9fb3167a",
+                "issuer_name": "Ondo Assets",
+                "market_cap": 34925698.08102752,
+                "volume_24h": 7728100.275503682
+              }
+            ],
+            "tradfi_markets": [
+              {
+                "exchange": {
+                  "slug": "binance",
+                  "name": "Binance",
+                  "exchange_id": 270
+                },
+                "ticker": "NVDA",
+                "market_url": "https://www.binance.com/en/stocks/EQ_NVDA"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Fear & Greed now",
+      "request": "GET https://pro-api.coinmarketcap.com/v3/fear-and-greed/latest",
+      "http": 200,
+      "ms": 278,
+      "credits": 1,
+      "error": null,
+      "data": {
+        "value": 10,
+        "update_time": "2026-11-29T16:08:10.022Z",
+        "value_classification": "Extreme fear"
+      }
+    },
+    {
+      "label": "Fear & Greed history",
+      "request": "GET https://pro-api.coinmarketcap.com/v3/fear-and-greed/historical?limit=3",
+      "http": 200,
+      "ms": 565,
+      "credits": 1,
+      "error": null,
+      "data": [
+        {
+          "timestamp": "1795824000",
+          "value": 9,
+          "value_classification": "Extreme fear"
+        },
+        {
+          "timestamp": "1795737600",
+          "value": 9,
+          "value_classification": "Extreme fear"
+        },
+        {
+          "timestamp": "1795651200",
+          "value": 10,
+          "value_classification": "Extreme fear"
+        }
+      ]
+    },
+    {
+      "label": "Global metrics",
+      "request": "GET https://pro-api.coinmarketcap.com/v1/global-metrics/quotes/latest",
+      "http": 200,
+      "ms": 294,
+      "credits": 1,
+      "error": null,
+      "data": {
+        "quote": {
+          "USD": {
+            "total_market_cap": 2053968387664.3396,
+            "total_volume_24h": 44208101129.76,
+            "total_volume_24h_reported": 286708369636.63,
+            "altcoin_volume_24h": 26613049897.73201,
+            "altcoin_volume_24h_reported": 177573785884.29303,
+            "altcoin_market_cap": 849397720915.524,
+            "defi_volume_24h": 7344820836.162728,
+            "defi_market_cap": 60612846454.518074,
+            "defi_volume_24h_reported": 58872901565.89926,
+            "defi_24h_percentage_change": -9.4593126993,
+            "stablecoin_volume_24h": 43893605976.37313,
+            "stablecoin_volume_24h_reported": 277707049661.6459,
+            "stablecoin_market_cap": 267078391855.88522,
+            "stablecoin_24h_percentage_change": -9.4065658693,
+            "derivatives_volume_24h": 391786284319.9741,
+            "derivatives_volume_24h_reported": 417550745477.269,
+            "derivatives_24h_percentage_change": 1.4236980206,
+            "total_market_cap_yesterday": 2041052556944.223,
+            "total_volume_24h_yesterday": 45768800191.41,
+            "total_market_cap_yesterday_percentage_change": 0.63280246,
+            "total_volume_24h_yesterday_percentage_change": -3.4099628,
+            "last_updated": "2026-11-29T16:16:59.999Z"
+          }
+        },
+        "btc_dominance": 58.646017824967,
+        "eth_dominance": 9.858812916514,
+        "active_cryptocurrencies": 7811,
+        "total_cryptocurrencies": 40287,
+        "active_market_pairs": 105286,
+        "active_exchanges": 989,
+        "total_exchanges": 13475,
+        "last_updated": "2026-11-29T16:16:59.999Z",
+        "eth_dominance_yesterday": 9.86591657,
+        "btc_dominance_yesterday": 58.55778726,
+        "eth_dominance_24h_percentage_change": -0.007103653486,
+        "btc_dominance_24h_percentage_change": 0.088230564967,
+        "defi_volume_24h": 7344820836.162728,
+        "defi_volume_24h_reported": 58872901565.89926,
+        "defi_market_cap": 60612846454.518074,
+        "defi_24h_percentage_change": -9.459312699262,
+        "stablecoin_volume_24h": 43893605976.37313,
+        "stablecoin_volume_24h_reported": 277707049661.6459,
+        "stablecoin_market_cap": 267078391855.88522,
+        "stablecoin_24h_percentage_change": -9.406565869276,
+        "derivatives_volume_24h": 391786284319.9741,
+        "derivatives_volume_24h_reported": 417550745477.269,
+        "derivatives_24h_percentage_change": 1.423698020598,
+        "total_crypto_dex_currencies": 67163643,
+        "today_incremental_crypto_number": 0,
+        "past_24h_incremental_crypto_number": 63694,
+        "past_7d_incremental_crypto_number": 413331,
+        "past_30d_incremental_crypto_number": 1980638,
+        "today_change_percent": 0.000031266926,
+        "tracked_yearly_number": {
+          "maxIncrementalNumber": 7681147,
+          "minIncrementalNumber": 22,
+          "maxIncrementalDate": "2026-03-19T00:00:00.000Z",
+          "minIncrementalDate": "2026-11-29T00:00:00.000Z"
+        }
+      }
+    },
+    {
+      "label": "Global metrics history",
+      "request": "GET https://pro-api.coinmarketcap.com/v1/global-metrics/quotes/historical?interval=daily&count=3",
+      "http": 200,
+      "ms": 753,
+      "credits": 1,
+      "error": null,
+      "data": {
+        "quotes": [
+          {
+            "timestamp": "2026-11-26T00:00:00.000Z",
+            "quote": {
+              "USD": {
+                "timestamp": "2026-11-26T00:00:00.000Z",
+                "total_market_cap": 2070895277649.73,
+                "total_volume_24h": 85268529794.33,
+                "total_volume_24h_reported": 721576500534.81,
+                "altcoin_market_cap": 856005452729.6,
+                "altcoin_volume_24h": 44719251466.24,
+                "altcoin_volume_24h_reported": 478070936138.13
+              }
+            },
+            "btc_dominance": 58.665,
+            "eth_dominance": 9.9846,
+            "active_cryptocurrencies": 7840,
+            "active_exchanges": 989,
+            "active_market_pairs": 106075
+          },
+          {
+            "timestamp": "2026-11-27T00:00:00.000Z",
+            "quote": {
+              "USD": {
+                "timestamp": "2026-11-27T00:00:00.000Z",
+                "total_market_cap": 2071613260338.43,
+                "total_volume_24h": 51876882465.38,
+                "total_volume_24h_reported": 359437241698.53,
+                "altcoin_market_cap": 854619790783.55,
+                "altcoin_volume_24h": 30137712825.57,
+                "altcoin_volume_24h_reported": 233225882166.46
+              }
+            },
+            "btc_dominance": 58.7462,
+            "eth_dominance": 9.9602,
+            "active_cryptocurrencies": 7830,
+            "active_exchanges": 989,
+            "active_market_pairs": 105751
+          },
+          {
+            "timestamp": "2026-11-28T00:00:00.000Z",
+            "quote": {
+              "USD": {
+                "timestamp": "2026-11-28T00:00:00.000Z",
+                "total_market_cap": 2057467068014.3,
+                "total_volume_24h": 72683598704.56,
+                "total_volume_24h_reported": 542835029440.76,
+                "altcoin_market_cap": 853135316841.39,
+                "altcoin_volume_24h": 40652113794.94,
+                "altcoin_volume_24h_reported": 354227344656.64
+              }
+            },
+            "btc_dominance": 58.5347,
+            "eth_dominance": 9.8706,
+            "active_cryptocurrencies": 7824,
+            "active_exchanges": 989,
+            "active_market_pairs": 105441
+          }
+        ]
+      }
+    },
+    {
+      "label": "Sectors",
+      "request": "GET https://pro-api.coinmarketcap.com/v1/cryptocurrency/categories?limit=3",
+      "http": 200,
+      "ms": 294,
+      "credits": 1,
+      "error": null,
+      "data": [
+        {
+          "id": "6051a82066fc1b42617d6dc0",
+          "name": "Filesharing",
+          "title": "Filesharing",
+          "description": "The File-sharing category includes decentralized protocols enabling peer-to-peer file sharing and distribution over blockchain networks, providing censorship-resistant alternatives to centralized file hosting services.",
+          "volume": 123243258.93799116,
+          "num_tokens": 51,
+          "avg_price_change": 6.114029350419877,
+          "market_cap": 1228853976.952554,
+          "market_cap_change": 3.054066676527,
+          "volume_change": 19.0251508263,
+          "last_updated": "2021-11-10T10:35:12.354Z"
+        },
+        {
+          "id": "605e2d3ed41eae1066535f7d",
+          "name": "Winklevoss Capital Portfolio",
+          "title": "Winklevoss Capital Portfolio",
+          "description": "The Winklevoss Capital Portfolio category tracks tokens that have received investment from Winklevoss Capital, the investment firm of Bitcoin pioneers and Gemini exchange co-founders Tyler and Cameron Winklevoss.",
+          "volume": 25245744118.820183,
+          "num_tokens": 6,
+          "avg_price_change": 0.6826387113956649,
+          "market_cap": 1420754139159.7048,
+          "market_cap_change": 0.703739694334,
+          "volume_change": 5.395292514179,
+          "last_updated": "2021-11-10T17:49:59.639Z"
+        },
+        {
+          "id": "60bdcb4acd44627a464e36c5",
+          "name": "Doggone Doggerel",
+          "title": "Doggone Doggerel",
+          "description": "The Doggone Doggerel category includes meme tokens inspired by dog-themed internet poetry and humor, a niche segment within the broader dog meme coin ecosystem driven by community creativity and speculative interest.",
+          "volume": 489184117.7213995,
+          "num_tokens": 448,
+          "avg_price_change": 2.0519009048061463,
+          "market_cap": 12038928292.769619,
+          "market_cap_change": 2.311228056734,
+          "volume_change": 8.628234722555,
+          "last_updated": "2024-09-14T06:49:50.123Z"
+        }
+      ]
+    },
+    {
+      "label": "Coins in a sector",
+      "request": "GET https://pro-api.coinmarketcap.com/v1/cryptocurrency/category?id=605e2ce9d41eae1066535f7c&limit=3",
+      "http": 200,
+      "ms": 630,
+      "credits": 1,
+      "error": null,
+      "data": {
+        "id": "605e2ce9d41eae1066535f7c",
+        "name": "a16z Portfolio",
+        "title": "a16z Portfolio",
+        "description": "The a16z Portfolio category tracks tokens backed by Andreessen Horowitz's crypto fund (a16z crypto), one of the most influential venture capital firms in the blockchain space with major investments across DeFi, infrastructure, and Web3.",
+        "volume": 26654950293.8004,
+        "coins": [
+          {
+            "id": 1,
+            "name": "Bitcoin",
+            "symbol": "BTC",
+            "slug": "bitcoin",
+            "tags": [
+              "mineable",
+              "pow",
+              "sha-256"
+            ],
+            "quote": {
+              "USD": {
+                "price": 59864.76002762281,
+                "tvl": null,
+                "volume_24h": 17604003941.468575,
+                "volume_change_24h": 11.268569458966,
+                "percent_change_1h": 0.043020321358,
+                "percent_change_24h": 0.810130362841,
+                "percent_change_7d": -1.756116817591,
+                "percent_change_30d": -22.803538300248,
+                "percent_change_60d": -28.977159489815,
+                "percent_change_90d": -23.789278450143,
+                "market_cap": 1204354752378.7136,
+                "market_cap_dominance": 58.6245,
+                "fully_diluted_market_cap": 1257159960580.08,
+                "last_updated": "2026-11-29T16:17:04.000Z"
+              }
+            },
+            "num_market_pairs": 12794,
+            "date_added": "2010-07-13T00:00:00.000Z",
+            "max_supply": 21000000,
+            "circulating_supply": 20117925,
+            "total_supply": 20117925,
+            "self_reported_circulating_supply": 0,
+            "self_reported_market_cap": 0,
+            "is_active": 1,
+            "infinite_supply": false,
+            "is_fiat": 0,
+            "minted_market_cap": 1204354752378.71,
+            "cmc_rank": 1,
+            "platform": null,
+            "tvl_ratio": null,
+            "last_updated": "2026-11-29T16:18:18.023Z"
+          },
+          {
+            "id": 1027,
+            "name": "Ethereum",
+            "symbol": "ETH",
+            "slug": "ethereum",
+            "tags": [
+              "pos",
+              "smart-contracts",
+              "ethereum-ecosystem"
+            ],
+            "quote": {
+              "USD": {
+                "price": 1656.2687192657324,
+                "tvl": null,
+                "volume_24h": 7270456271.549752,
+                "volume_change_24h": -2.037318202486,
+                "percent_change_1h": -0.024795632007,
+                "percent_change_24h": 0.60536873089,
+                "percent_change_7d": -3.402208841925,
+                "percent_change_30d": -25.865886831346,
+                "percent_change_60d": -38.35359023388,
+                "percent_change_90d": -32.737799844535,
+                "market_cap": 202499673569.15585,
+                "market_cap_dominance": 9.862,
+                "fully_diluted_market_cap": 202499673569.16,
+                "last_updated": "2026-11-29T16:17:04.000Z"
+              }
+            },
+            "num_market_pairs": 14490,
+            "date_added": "2015-08-07T00:00:00.000Z",
+            "max_supply": null,
+            "circulating_supply": 122262572.01725654,
+            "total_supply": 122262572.01725654,
+            "self_reported_circulating_supply": 0,
+            "self_reported_market_cap": 0,
+            "is_active": 1,
+            "infinite_supply": true,
+            "is_fiat": 0,
+            "minted_market_cap": 202499673569.16,
+            "cmc_rank": 2,
+            "platform": null,
+            "tvl_ratio": null,
+            "last_updated": "2026-11-29T16:18:18.174Z"
+          },
+          {
+            "id": 52,
+            "name": "XRP",
+            "symbol": "XRP",
+            "slug": "xrp",
+            "tags": [
+              "medium-of-exchange",
+              "enterprise-solutions",
+              "xrp-ecosystem"
+            ],
+            "quote": {
+              "USD": {
+                "price": 0.9448681883444359,
+                "tvl": null,
+                "volume_24h": 1184265402.3657253,
+                "volume_change_24h": 11.428178363347,
+                "percent_change_1h": 0.041093916049,
+                "percent_change_24h": 0.525400063448,
+                "percent_change_7d": 2.177485853795,
+                "percent_change_30d": -24.39194924394,
+                "percent_change_60d": -37.463057077058,
+                "percent_change_90d": -31.107036233732,
+                "market_cap": 60014821341.46671,
+                "market_cap_dominance": 2.9228,
+                "fully_diluted_market_cap": 94486818834.44,
+                "last_updated": "2026-11-29T16:17:04.000Z"
+              }
+            },
+            "num_market_pairs": 1904,
+            "date_added": "2013-08-04T00:00:00.000Z",
+            "max_supply": 100000000000,
+            "circulating_supply": 63516606953,
+            "total_supply": 99985583260,
+            "self_reported_circulating_supply": 0,
+            "self_reported_market_cap": 0,
+            "is_active": 1,
+            "infinite_supply": false,
+            "is_fiat": 0,
+            "minted_market_cap": 94473196915.44,
+            "cmc_rank": 6,
+            "platform": null,
+            "tvl_ratio": null,
+            "last_updated": "2026-11-29T16:18:18.084Z"
+          }
+        ],
+        "num_tokens": 33,
+        "last_updated": "2021-11-10T17:23:01.089Z",
+        "avg_price_change": 0.6240877246435069,
+        "market_cap": 1478901643222.316,
+        "market_cap_change": 0.680813292253,
+        "volume_change": 5.170566508742
+      }
+    },
+    {
+      "label": "Currency conversion",
+      "request": "GET https://pro-api.coinmarketcap.com/v2/tools/price-conversion?amount=1&id=1&convert=IDR",
+      "http": 200,
+      "ms": 297,
+      "credits": 1,
+      "error": null,
+      "data": {
+        "id": 1,
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "amount": 1,
+        "quote": {
+          "IDR": {
+            "price": 1098784744.7003288,
+            "last_updated": "2026-11-29T16:17:04.000Z"
+          }
+        },
+        "last_updated": "2026-11-29T16:18:18.023Z"
+      }
+    },
+    {
+      "label": "Plan and credit limits",
+      "request": "GET https://pro-api.coinmarketcap.com/v1/key/info",
+      "http": 200,
+      "ms": 315,
+      "credits": 0,
+      "error": null,
+      "data": {
+        "plan": {
+          "credit_limit_monthly": 450000,
+          "credit_limit_monthly_reset": "In 1 days, 7 hours, 41 minutes",
+          "credit_limit_monthly_reset_timestamp": "2026-12-01T00:00:00.000Z",
+          "rate_limit_minute": 600
+        },
+        "usage": {
+          "current_minute": {
+            "requests_made": 18,
+            "requests_left": 582
+          },
+          "current_day": {
+            "credits_used": 4810
+          },
+          "current_month": {
+            "credits_used": 290766,
+            "credits_left": 159234
+          }
+        }
+      }
+    }
+  ],
+  "websocket": {
+    "label": "Live prices over WebSocket",
+    "request": "wss://pro-stream.coinmarketcap.com/v1",
+    "messages": [
+      {
+        "type": "ack",
+        "id": 1,
+        "code": 0,
+        "channel": "market@crypto_latest_price",
+        "params": {
+          "crypto_ids": [
+            1,
+            1027
+          ]
+        },
+        "msg": "ok",
+        "sub_count": 2,
+        "sub_limit": 100
+      },
+      {
+        "type": "data",
+        "channel": "market@crypto_latest_price",
+        "params": {
+          "mode": "full",
+          "crypto_ids": 1
+        },
+        "data": {
+          "cid": 1,
+          "p": 59863.485312917095,
+          "vu": 17604003941.47,
+          "p24h": 0.807983788535,
+          "p7d": -1.758208748179,
+          "p30d": -22.805182063038,
+          "p60d": -28.978671796207,
+          "p3m": -23.790901223331,
+          "p1y": -34.292415154122,
+          "pytd": -31.594651379614,
+          "pall": 96814182.83798622,
+          "mc": 1204329107763.87,
+          "fdv24h": 0.807983788535,
+          "cs": 20117925
+        },
+        "ts": 1795969112331
+      },
+      {
+        "type": "data",
+        "channel": "market@crypto_latest_price",
+        "params": {
+          "crypto_ids": 1027,
+          "mode": "full"
+        },
+        "data": {
+          "cid": 1027,
+          "p": 1656.2186307979807,
+          "vu": 7270456271.55,
+          "p24h": 0.602326248285,
+          "p7d": -3.405130128363,
+          "p30d": -25.868128776807,
+          "p60d": -38.355454529312,
+          "p3m": -32.739833971307,
+          "p1y": -44.956807946518,
+          "pytd": -44.179976361862,
+          "pall": 58390.14499454176,
+          "mc": 202493549624.26,
+          "fdv24h": 0.602326248285,
+          "cs": 122262572.01725654
+        },
+        "ts": 1795969112424
+      },
+      {
+        "type": "data",
+        "channel": "market@crypto_latest_price",
+        "params": {
+          "mode": "full",
+          "crypto_ids": 1
+        },
+        "data": {
+          "cid": 1,
+          "p": 59863.485312917095,
+          "vu": 17580743724.34,
+          "p24h": 0.807983788535,
+          "p7d": -1.758208748179,
+          "p30d": -22.805182063038,
+          "p60d": -28.978671796207,
+          "p3m": -23.790901223331,
+          "p1y": -34.292415154122,
+          "pytd": -32.5345,
+          "pall": 96814182.83798622,
+          "mc": 1204329107763.8677,
+          "fdv24h": 0.807983788535,
+          "cs": 20117925
+        },
+        "ts": 1795969113350
+      }
+    ]
+  }
+}

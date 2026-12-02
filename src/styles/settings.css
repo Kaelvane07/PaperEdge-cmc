@@ -1,0 +1,142 @@
+.settings {
+  max-width: 760px;
+  margin: 0 auto;
+}
+.setting {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 250px);
+  align-items: center;
+  gap: 10px 20px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+}
+.setting:last-child {
+  border-bottom: 0;
+}
+.setting > label,
+.setting-label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.setting small {
+  color: var(--dim);
+  font-weight: 400;
+  font-size: 12px;
+}
+.setting-actions {
+  justify-self: end;
+  justify-content: flex-end;
+}
+.legal-links {
+  display: flex;
+  flex-direction: column;
+}
+.legal-links a {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+.legal-links a:last-child {
+  border-bottom: 0;
+}
+.legal {
+  max-width: 760px;
+  margin: 0 auto;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.legal h2 {
+  margin: 26px 0 6px;
+  color: var(--text);
+  font-size: 15px;
+}
+.legal p,
+.legal ul,
+.legal ol {
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+.legal ul {
+  padding-left: 20px;
+}
+.legal-nav a {
+  padding: 6px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+  font-size: 13px;
+}
+.legal-nav a.on {
+  background: var(--panel2);
+  color: var(--text);
+}
+
+.legal ol {
+  padding-left: 20px;
+}
+.legal li + li {
+  margin-top: 4px;
+}
+.legal-lead {
+  padding: 12px 14px;
+  border-left: 2px solid var(--accent);
+  background: var(--bg2);
+  border-radius: 0 10px 10px 0;
+  color: var(--text);
+}
+.legal-table td {
+  white-space: normal;
+  vertical-align: top;
+  min-width: 140px;
+}
+.legal a {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--control);
+  text-underline-offset: 3px;
+}
+
+.btn.google-btn {
+  justify-content: center;
+  gap: 10px;
+  background: #fff;
+  color: #1f1f1f;
+  border-color: #dadce0;
+  font-weight: 500;
+}
+.btn.google-btn:hover {
+  background: #f2f2f2;
+  color: #1f1f1f;
+}
+.join-or {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--dim);
+  font-size: 12px;
+}
+.join-or::before,
+.join-or::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+.rules-note {
+  margin: -6px 0 8px;
+}
+.plan {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.plan header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.plan h3 {
+  margin: 0;
+}
