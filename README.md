@@ -19,6 +19,11 @@ Built for **Build with CMC, Round 2** (DoraHacks, November 2026). **Track: Marke
 | X post | _add the post link here_ |
 | DoraHacks | https://dorahacks.io/hackathon/coinmarketcap-api-202611 |
 
+The live demo is an interactive copy of the app recorded from real CoinMarketCap API responses just before
+submission, so it keeps working after the hackathon's CMC API access ends on 9 December. Everything is clickable:
+trades, bots, chart scans and backtests run in your browser on the recorded prices. To run it on live CMC data, see
+[Run it locally](#run-it-locally).
+
 Practice money only. PaperEdge is not a broker and gives no financial advice.
 
 | | |
@@ -147,7 +152,7 @@ All calls run on the server. The key is read from `.env` and never sent to the b
 
 - **In the app**: the **CMC data** page lists every request the server made, live, with credits and response samples.
 - **In the repo**: [`docs/cmc-api-proof.json`](docs/cmc-api-proof.json) holds real responses from every endpoint above
-  and four WebSocket messages, captured on 29 November 2026. Regenerate it with `npm run proof`.
+  and four WebSocket messages, captured on 5 December 2026. Regenerate it with `npm run proof`.
 - **In code**: every REST call goes through one function, `cmc()` in [`server/market/cmc.mjs`](server/market/cmc.mjs),
   which enforces the daily credit budget, caches responses in SQLite and records the call log.
 
@@ -160,14 +165,14 @@ Excerpt from the proof file (perp funding for Bitcoin, trimmed):
   "credits": 1,
   "data": {
     "crypto_name": "Bitcoin",
-    "num_market_pairs": 150,
+    "num_market_pairs": 151,
     "market_pairs": [
       {
         "market_pair_symbol": "BTC/USDT",
         "category": "perpetual",
         "exchange": { "exchange_name": "Binance" },
         "exchange_reported_quotes": [
-          { "price": 61797.3, "open_interest": 6135284630.18, "funding_rate": 0.00005397 }
+          { "price": 42789.1, "open_interest": 4927540424.93, "funding_rate": 0.00005691 }
         ]
       }
     ]
