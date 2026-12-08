@@ -14,7 +14,7 @@ Built for **Build with CMC, Round 2** (DoraHacks, November 2026). **Track: Marke
 
 | | |
 |---|---|
-| Live demo | _add the deployed link here_ |
+| Live demo | https://paperedge.pages.dev |
 | Demo video | _add the video link here_ |
 | X post | _add the post link here_ |
 | DoraHacks | https://dorahacks.io/hackathon/coinmarketcap-api-202611 |
@@ -301,11 +301,18 @@ npm run build:sample
 ```
 
 ```bash
-npx wrangler pages deploy dist-sample --project-name paperedge
+npx wrangler pages deploy dist-sample --project-name paperedge --branch main
 ```
 
-The first deploy asks you to log in to Cloudflare and creates the project. The site is then live at
-`https://paperedge.pages.dev`. To refresh the data, run the three commands again. You can also upload the
+The first time, log in with `npx wrangler login` and create the project once:
+
+```bash
+npx wrangler pages project create paperedge --production-branch main --force
+```
+
+`--force` keeps the project on classic Cloudflare Pages: newer Wrangler versions otherwise hand Pages commands to
+Workers, which needs a different setup. The site is then live at https://paperedge.pages.dev. To refresh the data,
+run `npm run sample -- --ai`, `npm run build:sample` and the deploy command again. You can also upload the
 `dist-sample` folder by hand in the Cloudflare dashboard (Workers & Pages, Create, Pages, Upload assets).
 
 ## Security
