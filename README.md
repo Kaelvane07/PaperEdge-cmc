@@ -16,8 +16,8 @@ Built for **Build with CMC, Round 2** (DoraHacks, November 2026). **Track: Marke
 |---|---|
 | Live demo | https://paperedge.pages.dev |
 | Demo video | https://www.youtube.com/watch?v=lrVkY9BDi0o |
-| X post | _add the post link here_ |
-| DoraHacks | https://dorahacks.io/hackathon/coinmarketcap-api-202611 |
+| X post | https://x.com/Kaelvane07/status/2130202279911547310 |
+| DoraHacks | https://dorahacks.io/build/53666 |
 
 The live demo is an interactive copy of the app recorded from real CoinMarketCap API responses just before
 submission, so it keeps working after the hackathon's CMC API access ends on 9 December. Everything is clickable:
