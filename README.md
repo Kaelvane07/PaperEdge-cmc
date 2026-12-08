@@ -15,7 +15,7 @@ Built for **Build with CMC, Round 2** (DoraHacks, November 2026). **Track: Marke
 | | |
 |---|---|
 | Live demo | https://paperedge.pages.dev |
-| Demo video | _add the video link here_ |
+| Demo video | https://www.youtube.com/watch?v=lrVkY9BDi0o |
 | X post | _add the post link here_ |
 | DoraHacks | https://dorahacks.io/hackathon/coinmarketcap-api-202611 |
 
