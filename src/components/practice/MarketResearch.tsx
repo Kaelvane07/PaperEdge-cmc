@@ -6,6 +6,7 @@ import { Sparkline } from "../share/ShareAttachment";
 import { Modal, SymbolDot } from "../ui";
 import { Bone, LoadError, RowsSkeleton } from "../Skeleton";
 import { Select } from "../pickers/Select";
+import { NO_VALUE } from "../../lib/format";
 
 interface FngPoint {
   t: number;
@@ -80,7 +81,7 @@ export function MarketTrends({ now }: { now?: Overview | null }) {
             </b>
           </div>
           <Sparkline values={caps} tone={toneOf(capMove)} height={40} />
-          <div className="tiny dim">BTC dominance {dominance?.toFixed(1) ?? "–"}%</div>
+          <div className="tiny dim">BTC dominance {dominance?.toFixed(1) ?? NO_VALUE}%</div>
         </div>
       )}
     </div>

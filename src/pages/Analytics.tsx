@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { useAnalysis } from "../lib/useAnalysis";
 import { FLAG_META, emotionLabel, groupBy } from "../lib/stats";
-import { fmtDuration, num, pct, tradeR } from "../lib/format";
+import { fmtDuration, NO_VALUE, num, pct, tradeR } from "../lib/format";
 import { useStore } from "../lib/store";
 import { BreakdownTable, PnlBars, RHistogram } from "../components/charts";
 import { GlobalFilters, Kpi, Money, PageHead } from "../components/ui";
@@ -29,7 +29,7 @@ export default function Analytics() {
           const m = (+new Date(t.closeTime) - +new Date(t.openTime)) / 60000;
           return m < 15 ? "a" : m < 60 ? "b" : m < 240 ? "c" : m < 1440 ? "d" : "e";
         },
-        (k) => ({ a: "< 15m", b: "15m–1h", c: "1–4h", d: "4h–1d", e: ">1 day" })[k]!,
+        (k) => ({ a: "< 15m", b: "15m to 1h", c: "1h to 4h", d: "4h to 1 day", e: "> 1 day" })[k]!,
       ).sort((x, y) => x.key.localeCompare(y.key)),
     [trades],
   );
@@ -161,7 +161,7 @@ export default function Analytics() {
             <Kpi label="Avg hold" value={fmtDuration(s.avgHoldMin)} sub={`${s.maxWinStreak} best streak`} />
             <Kpi
               label="Total R"
-              value={s.totalR !== undefined ? `${s.totalR.toFixed(1)}R` : "–"}
+              value={s.totalR !== undefined ? `${s.totalR.toFixed(1)}R` : NO_VALUE}
               sub={`${s.rCount} trades with a stop`}
             />
           </div>
@@ -188,8 +188,10 @@ export default function Analytics() {
                 <br />
                 <br />
                 Break-even win rate at your payoff ratio of {num(s.payoff)}:{" "}
-                <b className="mono">{s.payoff > 0 && Number.isFinite(s.payoff) ? pct(1 / (1 + s.payoff), 0) : "–"}</b>.
-                You're at <b className="mono">{pct(s.winRate, 0)}</b>.
+                <b className="mono">
+                  {s.payoff > 0 && Number.isFinite(s.payoff) ? pct(1 / (1 + s.payoff), 0) : NO_VALUE}
+                </b>
+                . You're at <b className="mono">{pct(s.winRate, 0)}</b>.
               </div>
             </div>
           </div>

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Area, AreaChart, ReferenceLine, ResponsiveContainer, Tooltip, YAxis } from "recharts";
-import { money } from "../../lib/format";
+import { money, NO_VALUE } from "../../lib/format";
 import {
   dateTime,
   inPortfolio,
@@ -171,7 +171,7 @@ function Results({ trades, start }: { trades: PaperTrade[]; start: number }) {
                 <td className="r mono">{g.n}</td>
                 <td className="r mono">{g.winRate?.toFixed(0)}%</td>
                 <td className="r mono">{money(g.average, "USD", { sign: true })}</td>
-                <td className="r mono">{g.factor?.toFixed(2) ?? "–"}</td>
+                <td className="r mono">{g.factor?.toFixed(2) ?? NO_VALUE}</td>
                 <td className={`r mono ${toneOf(g.net)}`}>{money(g.net, "USD", { sign: true })}</td>
                 <td>{verdict(g.n, g.net, g.factor)}</td>
               </tr>
@@ -295,7 +295,7 @@ export default function PortfolioPage() {
         />
         <Kpi
           label="Win rate"
-          value={closed ? `${Math.round((wins / closed) * 100)}%` : "–"}
+          value={closed ? `${Math.round((wins / closed) * 100)}%` : NO_VALUE}
           sub={closed ? `${wins} won, ${closed - wins} lost of ${closed} closed` : "Close a trade to see it"}
         />
         <Kpi label="Free cash" value={money(data.available)} sub={`Started with ${START_TEXT}`} />

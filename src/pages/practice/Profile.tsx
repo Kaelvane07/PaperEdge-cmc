@@ -5,6 +5,7 @@ import { signed, toneOf, useAction, useLive, useSession, type Profile } from "..
 import { Avatar, PostCard } from "../../components/practice/PostCard";
 import { LoadError, ProfileSkeleton } from "../../components/Skeleton";
 import { ReportModal } from "../../components/ReportModal";
+import { NO_VALUE } from "../../lib/format";
 
 export default function ProfilePage() {
   const { handle = "" } = useParams();
@@ -19,7 +20,7 @@ export default function ProfilePage() {
   const base = `users/${data.handle}`;
   const scores = [
     ["Average per call", signed(data.average), toneOf(data.average)],
-    ["Calls in profit", data.inProfit === null ? "–" : `${data.inProfit.toFixed(0)}%`, ""],
+    ["Calls in profit", data.inProfit === null ? NO_VALUE : `${data.inProfit.toFixed(0)}%`, ""],
     ["Best peak", signed(data.best), toneOf(data.best)],
     ["Targets hit", `${data.targets} of ${data.calls}`, ""],
   ];

@@ -8,6 +8,7 @@ import { describeStrategy, summary, type Tested } from "../lib/lab";
 import type { SavedTest, Strategy } from "../lib/types";
 import { PageHead, SymbolDot } from "../components/ui";
 import { WatchButton } from "../components/lab/WatchButton";
+import { NO_VALUE } from "../lib/format";
 
 const VERDICT: Record<SavedTest["verdict"], [string, string]> = {
   none: ["Never triggered", ""],
@@ -123,7 +124,7 @@ function SavedCard({ st }: { st: Strategy & { backtest?: SavedTest } }) {
         </div>
         <div>
           <small>Win rate</small>
-          <b className="mono">{b.winRate === null ? "–" : `${b.winRate.toFixed(0)}%`}</b>
+          <b className="mono">{b.winRate === null ? NO_VALUE : `${b.winRate.toFixed(0)}%`}</b>
         </div>
         <div>
           <small>Worst drop</small>

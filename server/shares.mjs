@@ -1,4 +1,4 @@
-import { DAY, Oops, text } from "./util.mjs";
+import { DAY, NO_VALUE, Oops, text } from "./util.mjs";
 
 const SHARE_LIMITS = { perDay: 20, total: 50 };
 const KINDS = new Set(["portfolio", "backtest"]);
@@ -29,7 +29,7 @@ export function compactPreview(s) {
       returnPct: x.returnPct,
       curve: thin(x.curve.map((c) => c.pct)),
       stats: [
-        { label: "Win rate", value: x.winRate === null ? "–" : `${Math.round(x.winRate)}%` },
+        { label: "Win rate", value: x.winRate === null ? NO_VALUE : `${Math.round(x.winRate)}%` },
         { label: "Closed trades", value: String(x.closedTrades) },
         { label: "Open positions", value: String(x.positions.length) },
       ],
@@ -43,7 +43,7 @@ export function compactPreview(s) {
     curve: thin(r.curve.map((c) => round(c.value, 2))),
     stats: [
       { label: "Trades", value: String(r.total.trades) },
-      { label: "Win rate", value: r.total.winRate === null ? "–" : `${Math.round(r.total.winRate)}%` },
+      { label: "Win rate", value: r.total.winRate === null ? NO_VALUE : `${Math.round(r.total.winRate)}%` },
       { label: "Worst drop", value: `${round(r.drawdownPct, 1)}%` },
     ],
   };

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { bigUsd, priceText, useSession, type Quote } from "../../lib/api";
 import { sampleGet } from "../../lib/sample";
+import { NO_VALUE } from "../../lib/format";
 
 function useBackup(q: Quote, need: boolean) {
   const [backup, setBackup] = useState<Quote | null>(null);
@@ -20,8 +21,8 @@ function useBackup(q: Quote, need: boolean) {
   return backup;
 }
 
-const rate = (r: number | null | undefined) => (r == null ? "–" : `${r >= 0 ? "+" : ""}${(r * 100).toFixed(4)}%`);
-const gap = (g: number | null | undefined) => (g == null ? "–" : `${g >= 0 ? "+" : ""}${g.toFixed(2)}%`);
+const rate = (r: number | null | undefined) => (r == null ? NO_VALUE : `${r >= 0 ? "+" : ""}${(r * 100).toFixed(4)}%`);
+const gap = (g: number | null | undefined) => (g == null ? NO_VALUE : `${g >= 0 ? "+" : ""}${g.toFixed(2)}%`);
 
 function Unavailable({ title, source, message }: { title: string; source: string; message: string }) {
   return (

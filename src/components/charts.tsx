@@ -15,7 +15,7 @@ import {
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import type { Trade } from "../lib/types";
 import { dailyPnl, edgeVerdict, equityCurve, type Group } from "../lib/stats";
-import { dayKey, money, num, pct } from "../lib/format";
+import { dayKey, money, NO_VALUE, num, pct } from "../lib/format";
 import { useStore } from "../lib/store";
 import { Money } from "./ui";
 import { MONO } from "../lib/fonts";
@@ -303,7 +303,7 @@ export function BreakdownTable({
                 <td className="r mono">{g.s.count}</td>
                 <td className="r mono">{pct(g.s.winRate, 0)}</td>
                 {!compact && <td className="r mono">{num(g.s.profitFactor)}</td>}
-                <td className="r mono">{g.s.avgR !== undefined ? g.s.avgR.toFixed(2) : "–"}</td>
+                <td className="r mono">{g.s.avgR !== undefined ? g.s.avgR.toFixed(2) : NO_VALUE}</td>
                 {!compact && (
                   <td className="r">
                     <Money v={g.s.expectancy} />

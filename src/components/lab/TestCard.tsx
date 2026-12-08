@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from "react";
 import { Area, AreaChart, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import { BookmarkCheck, BookmarkPlus, ChevronDown, RotateCcw, SlidersHorizontal } from "lucide-react";
-import { uid } from "../../lib/format";
+import { NO_VALUE, uid } from "../../lib/format";
 import { useStore } from "../../lib/store";
 import { pctText } from "../../lib/fees";
 import { dateTime, priceText, shortDate, signed, toneOf, useSession } from "../../lib/api";
@@ -37,7 +37,7 @@ function PeriodRow({ label, period }: { label: string; period: Period }) {
     <tr>
       <td>{label}</td>
       <td className="r mono">{period.trades}</td>
-      <td className="r mono">{period.winRate === null ? "–" : `${period.winRate.toFixed(0)}%`}</td>
+      <td className="r mono">{period.winRate === null ? NO_VALUE : `${period.winRate.toFixed(0)}%`}</td>
       <td className={`r mono ${toneOf(period.returnPct)}`}>{signed(period.returnPct, 1)}</td>
     </tr>
   );

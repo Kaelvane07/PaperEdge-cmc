@@ -4,7 +4,7 @@ import { NotebookPen, Search, X } from "lucide-react";
 import { useAnalysis } from "../lib/useAnalysis";
 import { useStore } from "../lib/store";
 import { FLAG_META, emotionLabel, type FlagId } from "../lib/stats";
-import { dayKey, fmtDuration, holdMinutes, pct, rMult, tradeR } from "../lib/format";
+import { dayKey, fmtDuration, holdMinutes, NO_VALUE, pct, rMult, tradeR } from "../lib/format";
 import { EMOTIONS, type DayNote, type Emotion } from "../lib/types";
 import { GlobalFilters, Modal, Money, PageHead, SymbolDot } from "../components/ui";
 import { PositionsPanel } from "../components/Positions";
@@ -142,7 +142,7 @@ export default function Journal() {
           {day && <span className="chip on"> {day}</span>}
           <span className="muted">{filtered.length} trades</span>
           <span className="muted">
-            Win rate <b className="mono">{filtered.length ? pct(wins / filtered.length, 0) : "–"}</b>
+            Win rate <b className="mono">{filtered.length ? pct(wins / filtered.length, 0) : NO_VALUE}</b>
           </span>
           <span className="muted">
             Net <Money v={total} className="bold" />

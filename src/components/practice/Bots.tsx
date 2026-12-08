@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Bot as BotIcon, Pause, Play, Trash2 } from "lucide-react";
-import { money } from "../../lib/format";
+import { money, NO_VALUE } from "../../lib/format";
 import { assetPath, priceText, timeAgo, toneOf, useAction, useLive, type Bot } from "../../lib/api";
 import { describeStrategy } from "../../lib/lab";
 import { Modal, SymbolDot } from "../ui";
@@ -61,12 +61,12 @@ function BotCard({ bot, onDelete }: { bot: Bot; onDelete: () => void }) {
         </div>
         <div>
           <small>Win rate</small>
-          <b className="mono">{winRate === null ? "–" : `${winRate}%`}</b>
+          <b className="mono">{winRate === null ? NO_VALUE : `${winRate}%`}</b>
         </div>
         <div>
           <small>Bot profit</small>
           <b className={`mono ${toneOf(bot.stats.pnl)}`}>
-            {bot.stats.trades ? money(bot.stats.pnl, "USD", { sign: true }) : "–"}
+            {bot.stats.trades ? money(bot.stats.pnl, "USD", { sign: true }) : NO_VALUE}
           </b>
         </div>
         <div>
@@ -81,7 +81,7 @@ function BotCard({ bot, onDelete }: { bot: Bot; onDelete: () => void }) {
             Entry <b className="mono">{priceText(p.entry)}</b>
           </span>
           <span>
-            Stop <b className="mono neg">{p.sl ? priceText(p.sl) : "–"}</b>
+            Stop <b className="mono neg">{p.sl ? priceText(p.sl) : "Not set"}</b>
           </span>
           <span>
             Target <b className="mono pos">{p.tp ? priceText(p.tp) : "Exit rule"}</b>

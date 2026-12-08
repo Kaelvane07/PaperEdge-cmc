@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { Plus, Trash2, X } from "lucide-react";
-import { money } from "../../lib/format";
+import { money, NO_VALUE } from "../../lib/format";
 import {
   api,
   assetPath,
@@ -199,7 +199,7 @@ function AddBuy({ onClose }: { onClose: () => void }) {
         </label>
         <div className="row between">
           <span className="small muted">
-            Total cost <b className="mono">{Number.isFinite(total) && total > 0 ? money(total) : "–"}</b>
+            Total cost <b className="mono">{Number.isFinite(total) && total > 0 ? money(total) : NO_VALUE}</b>
           </span>
           <button className="btn primary" data-guide="buy-save" disabled={busy || !ready}>
             {busy ? "Adding" : "Add buy"}
@@ -278,7 +278,7 @@ function SellLot({ lot, onClose }: { lot: HoldingLot; onClose: () => void }) {
           <span className="small muted">
             Profit{" "}
             <b className={`mono ${Number.isFinite(pnl) ? toneOf(pnl) : ""}`}>
-              {Number.isFinite(pnl) && ready ? money(pnl, "USD", { sign: true }) : "–"}
+              {Number.isFinite(pnl) && ready ? money(pnl, "USD", { sign: true }) : NO_VALUE}
             </b>
           </span>
           <button className="btn primary" disabled={busy || !ready}>
@@ -336,13 +336,13 @@ function LotRow({ lot, onSell, onDelete }: { lot: HoldingLot; onSell: () => void
         <div className="tiny dim">at {priceText(lot.price)}</div>
       </td>
       <td className="r mono">
-        {lot.value === null ? "–" : money(lot.value)}
+        {lot.value === null ? NO_VALUE : money(lot.value)}
         <div className="tiny dim">
           {sold ? `sold at ${priceText(sold.price)}` : lot.now ? `now ${priceText(lot.now)}` : "no price"}
         </div>
       </td>
       <td className={`r mono ${lot.pnl === null ? "" : toneOf(lot.pnl)}`}>
-        {lot.pnl === null ? "–" : money(lot.pnl, "USD", { sign: true })}
+        {lot.pnl === null ? NO_VALUE : money(lot.pnl, "USD", { sign: true })}
         {lot.pnlPct !== null && <div className="tiny">{signed(lot.pnlPct)}</div>}
       </td>
       <td className="r">
@@ -433,7 +433,7 @@ export function HoldingsTracker() {
             <Kpi
               label="Unrealized profit"
               value={<span className={toneOf(t.pnl)}>{money(t.pnl, "USD", { sign: true })}</span>}
-              sub={t.pnlPct === null ? "–" : <span className={toneOf(t.pnl)}>{signed(t.pnlPct)} on cost</span>}
+              sub={t.pnlPct === null ? NO_VALUE : <span className={toneOf(t.pnl)}>{signed(t.pnlPct)} on cost</span>}
             />
             <Kpi label="Cost basis" value={money(t.cost)} sub="What you paid, with fees" />
             <Kpi

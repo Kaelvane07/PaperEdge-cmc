@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Pause, Play, Shuffle, SkipForward } from "lucide-react";
-import { money } from "../../lib/format";
+import { money, NO_VALUE } from "../../lib/format";
 import { nativePrice, toneOf, useLive, type Asset, type Bar, type Side } from "../../lib/api";
 import {
   START_EQUITY,
@@ -137,7 +137,7 @@ function Session({ asset, bars }: { asset: Asset; bars: Bar[] }) {
           </div>
           <div>
             <small>Wins</small>
-            <b>{state.trades.length ? `${Math.round((wins / state.trades.length) * 100)}%` : "–"}</b>
+            <b>{state.trades.length ? `${Math.round((wins / state.trades.length) * 100)}%` : NO_VALUE}</b>
           </div>
         </div>
         <div className="replay-price">

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { ArrowDownRight, ArrowUpRight, ChevronDown, NotebookPen, SlidersHorizontal } from "lucide-react";
-import { money } from "../../lib/format";
+import { money, NO_VALUE } from "../../lib/format";
 import { useStore } from "../../lib/store";
 import {
   inPortfolio,
@@ -553,7 +553,7 @@ export function Ticket({ quote, product, account }: { quote: Quote; product: Pro
             </div>
             <div>
               <dt>Liquidation near</dt>
-              <dd className="warn-text">{liq ? nativePrice(liq, currency) : "–"}</dd>
+              <dd className="warn-text">{liq ? nativePrice(liq, currency) : NO_VALUE}</dd>
             </div>
             <div>
               <dt>

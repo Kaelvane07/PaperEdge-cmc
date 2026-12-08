@@ -6,6 +6,7 @@ export class Oops extends Error {
 }
 export const MIN = 60_000;
 export const DAY = 86_400_000;
+export const NO_VALUE = "n/a";
 
 export const nextMinute = (t = Date.now()) => Math.ceil(t / MIN) * MIN;
 

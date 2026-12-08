@@ -11,6 +11,7 @@ import { ReportModal } from "../components/ReportModal";
 import { SessionHost } from "../components/practice/shared";
 import { postOnX, shareUrl } from "../components/share/ShareLink";
 import { Replies } from "../components/practice/Replies";
+import { NO_VALUE } from "../lib/format";
 
 interface PortfolioSnapshot {
   returnPct: number;
@@ -303,7 +304,7 @@ function PortfolioView({ p, amounts }: { p: PortfolioSnapshot; amounts: boolean 
         />
         <Kpi
           label="Win rate"
-          value={p.winRate === null ? "–" : `${Math.round(p.winRate)}%`}
+          value={p.winRate === null ? NO_VALUE : `${Math.round(p.winRate)}%`}
           sub={`${p.closedTrades} closed trades`}
         />
         <Kpi
@@ -376,7 +377,7 @@ function PortfolioView({ p, amounts }: { p: PortfolioSnapshot; amounts: boolean 
                     </td>
                     <td>{x.side === "long" ? (x.kind === "spot" ? "Buy" : "Long") : "Short"}</td>
                     <td className="r mono">{priceText(x.entry)}</td>
-                    <td className="r mono">{x.mark === null ? "–" : priceText(x.mark)}</td>
+                    <td className="r mono">{x.mark === null ? NO_VALUE : priceText(x.mark)}</td>
                     <td className={`r mono ${toneOf(x.pnlPct)}`}>
                       {signed(x.pnlPct, 1)}
                       {amounts && x.pnl !== undefined && <span className="dim"> {usd(x.pnl)}</span>}
@@ -415,7 +416,7 @@ function PortfolioView({ p, amounts }: { p: PortfolioSnapshot; amounts: boolean 
                         {t.kind === "perp" ? ` ${t.leverage}x` : ""}
                       </span>
                     </td>
-                    <td className="dim">{t.strategy ?? "–"}</td>
+                    <td className="dim">{t.strategy ?? NO_VALUE}</td>
                     <td className="r mono">{priceText(t.entry)}</td>
                     <td className="r mono">{priceText(t.exit)}</td>
                     <td className={`r mono ${toneOf(t.pnlPct)}`}>

@@ -3,6 +3,7 @@ import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
 import { SAMPLE, sampleApi, sampleGet, switchToSample, type SampleError } from "./sample";
 import type { RuleStrategy } from "./lab";
+import { NO_VALUE } from "./format";
 
 export type Product = "spot" | "perp" | "option";
 export type Side = "long" | "short";
@@ -533,7 +534,7 @@ export function usePortfolio() {
 export const assetPath = (id: string, product?: Product) =>
   `/trade-market/${encodeURIComponent(id)}${product ? `?product=${product}` : ""}`;
 export function signed(n: number | null | undefined, digits = 2) {
-  if (n == null || !Number.isFinite(n)) return "–";
+  if (n == null || !Number.isFinite(n)) return NO_VALUE;
   const text = n.toFixed(digits);
 
   return Number(text) === 0 ? `${Math.abs(Number(text)).toFixed(digits)}%` : `${n > 0 ? "+" : ""}${text}%`;
@@ -541,7 +542,7 @@ export function signed(n: number | null | undefined, digits = 2) {
 export const toneOf = (n: number | null | undefined) => (!n ? "flat" : n > 0 ? "pos" : "neg");
 
 export function priceText(n: number | null | undefined) {
-  if (n == null || !Number.isFinite(n)) return "–";
+  if (n == null || !Number.isFinite(n)) return NO_VALUE;
   const a = Math.abs(n);
   if (a >= 100000) return n.toLocaleString("en-US", { maximumFractionDigits: 0 });
   if (a >= 100) return n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -552,12 +553,14 @@ export function priceText(n: number | null | undefined) {
 
 export function nativePrice(n: number | null | undefined, currency?: string) {
   const s = priceText(n);
-  if (s === "–" || currency === "") return s;
+  if (s === NO_VALUE || currency === "") return s;
   return !currency || currency === "USD" ? `$${s}` : `${currency} ${s}`;
 }
 
 export function bigUsd(n: number | null | undefined) {
-  return n ? `$${new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 2 }).format(n)}` : "–";
+  return n
+    ? `$${new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 2 }).format(n)}`
+    : NO_VALUE;
 }
 
 export function timeAgo(t: number) {

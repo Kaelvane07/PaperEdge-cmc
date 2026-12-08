@@ -1,5 +1,7 @@
 import type { Trade } from "./types";
 
+export const NO_VALUE = "n/a";
+
 const SYMBOLS: Record<string, string> = {
   USD: "$",
   EUR: "€",
@@ -29,7 +31,7 @@ export const pct = (n: number, digits = 1) => `${(n * 100).toFixed(digits)}%`;
 export const num = (n: number, digits = 2) =>
   Number.isFinite(n) ? n.toLocaleString(undefined, { maximumFractionDigits: digits, minimumFractionDigits: 0 }) : "∞";
 export const rMult = (n: number | undefined) =>
-  n === undefined || !Number.isFinite(n) ? "–" : `${n >= 0 ? "+" : ""}${n.toFixed(2)}R`;
+  n === undefined || !Number.isFinite(n) ? NO_VALUE : `${n >= 0 ? "+" : ""}${n.toFixed(2)}R`;
 
 export const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 

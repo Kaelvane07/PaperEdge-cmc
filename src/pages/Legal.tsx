@@ -240,7 +240,8 @@ export const DOCS: Record<string, Doc> = {
           You can delete your account at any time in Settings; it is removed from the live database straight away. We
           may suspend or close an account for a serious or repeated breach, for legal reasons, or to protect others.
           Except in urgent cases or where the law prevents it, we'll explain why and give you reasonable notice and a
-          chance to export your data. Sections that by their nature should continue (such as 12, 18–20 and 22–24) do.
+          chance to export your data. Sections that by their nature should continue (such as 12, 18 to 20 and 22 to 24)
+          do.
         </p>
 
         <h2>22. Disputes</h2>

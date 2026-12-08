@@ -7,6 +7,7 @@ import { useStore } from "../lib/store";
 import { DEMO_TRADERS, loadDemoJournal, type DemoTrader } from "../lib/demoJournal";
 import { GlobalFilters, Kpi, PageHead } from "../components/ui";
 import { StatsSkeleton } from "../components/Skeleton";
+import { NO_VALUE } from "../lib/format";
 
 interface Group {
   n: number;
@@ -51,7 +52,7 @@ const VERDICT: Record<EdgeResult["verdict"], { label: string; tone: string }> = 
   few: { label: "Not enough trades", tone: "info" },
 };
 
-const signedPct = (n: number | null | undefined) => (n == null ? "–" : `${n > 0 ? "+" : ""}${n.toFixed(1)}%`);
+const signedPct = (n: number | null | undefined) => (n == null ? NO_VALUE : `${n > 0 ? "+" : ""}${n.toFixed(1)}%`);
 
 function Spread({ r }: { r: EdgeResult }) {
   if (!r.spread) return null;
@@ -107,7 +108,7 @@ function Compare({
               <tr key={label as string}>
                 <td>{label as string}</td>
                 <td className="r mono">{x.n}</td>
-                <td className="r mono">{x.winRate == null ? "–" : `${x.winRate}%`}</td>
+                <td className="r mono">{x.winRate == null ? NO_VALUE : `${x.winRate}%`}</td>
                 <td className={`r mono ${x.avgReturn && x.avgReturn > 0 ? "pos" : x.avgReturn ? "neg" : ""}`}>
                   {signedPct(x.avgReturn)}
                 </td>
@@ -350,7 +351,7 @@ export default function EdgeCheck() {
               />
               <Kpi
                 label="Beat holding BTC"
-                value={result.btc ? `${Math.round((result.btc.beat / result.btc.n) * 100)}%` : "–"}
+                value={result.btc ? `${Math.round((result.btc.beat / result.btc.n) * 100)}%` : NO_VALUE}
                 sub={result.btc ? `${result.btc.beat} of ${result.btc.n} longs` : "needs longs held 1 day+"}
               />
             </div>
@@ -455,9 +456,9 @@ export default function EdgeCheck() {
                         </td>
                         <td className="mono small">{new Date(t.open).toLocaleDateString()}</td>
                         <td className={`r mono ${t.ret > 0 ? "pos" : t.ret < 0 ? "neg" : ""}`}>{signedPct(t.ret)}</td>
-                        <td className="r mono">{t.percentile == null ? "–" : `${t.percentile}%`}</td>
-                        <td className="r mono">{t.mood ?? "–"}</td>
-                        <td className="r hide-mobile">{t.chased ? <span className="chip warn">Yes</span> : "–"}</td>
+                        <td className="r mono">{t.percentile == null ? NO_VALUE : `${t.percentile}%`}</td>
+                        <td className="r mono">{t.mood ?? NO_VALUE}</td>
+                        <td className="r hide-mobile">{t.chased ? <span className="chip warn">Yes</span> : "No"}</td>
                       </tr>
                     ))}
                   </tbody>
